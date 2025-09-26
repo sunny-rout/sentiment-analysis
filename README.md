@@ -25,15 +25,19 @@ A RESTful API built with Python and FastAPI for analyzing the sentiment of text.
 sentiment-analysis/
 ├── app/
 │   ├── api/
-│   │   ├── models.py       # Pydantic models for request/response
-│   │   └── routes.py       # API endpoint definitions
+│   │   ├── models.py           # Pydantic models for request/response
+│   │   └── routes.py           # API endpoint definitions
 │   ├── services/
-│   │   └── sentiment.py    # Core sentiment analysis logic
+│   │   └── sentiment.py        # Core sentiment analysis logic
 │   ├── config/
-│   │   └── config.py       # Application configuration
-│   └── __init__.py         # Application factory
+│   │   └── config.py           # Application configuration
+|   ├── utils/
+│   │   |── exceptions.py       # Handling expceptions
+|   |   └── sentiment_utils.py  # Sentiment analysis operations
+|   |
+│   └── __init__.py             # Application factory
 ├── tests/
-│   ├── test_api.py         # Tests for the API endpoints
+│   ├── test_api.py             # Tests for the API endpoints
 │   └── test_sentiment_analyzer.py # Unit tests for the sentiment service
 ├── .vscode/
 │   └── launch.json         # VS Code debugger configuration
